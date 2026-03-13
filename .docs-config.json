@@ -1,0 +1,13 @@
+{
+  "contextFile": "context.md",
+  "fixFile": "fix.md",
+  "progressFile": "avances.md",
+  "autoUpdate": true,
+  "keywords": {
+    "fix": ["fix", "bug", "hotfix", "patch", "solución", "error"],
+    "feature": ["feat", "feature", "add", "implement", "complete", "terminado"],
+    "context": ["context", "arquitectura", "decisión", "cambio mayor"]
+  },
+  "dateFormat": "YYYY-MM-DD",
+  "language": "es"
+}
